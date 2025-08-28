@@ -1,0 +1,11 @@
+# venv & Python junk
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.DS_Store
+
+# local data
+app/tasks.json
